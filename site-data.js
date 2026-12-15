@@ -1,10 +1,10 @@
 window.SITE_DATA = { sponsors: [
-  ["アヤノ", "asset03.webp", "描き下ろしNFT"],
-  ["ゆみりん", "asset04.webp", "描き下ろしNFT"],
+  ["アヤノ", "asset03.webp", "特製書き下ろしNFT"],
+  ["ゆみりん", "asset04.webp", "特製書き下ろしNFT"],
   ["ササニシキのMATOBA", "asset05.webp", "ササニシキ米3合パック（2名）"],
   ["くらり", "asset06.webp", "名古屋名物"],
   ["ザッキー", "asset07.webp", "Baruno香り袋"],
-  ["めるてぃほっぺ", "asset08.webp", "描き下ろしNFT"],
+  ["めるてぃほっぺ", "asset08.webp", "特製書き下ろしNFT"],
   ["44（ヨッシー）", "asset09.webp", "Peanut Butter とPeanut Butter CANDY"],
   ["ブドウちゃん", "asset10.webp", "NFT（グルコースマンi）"],
   ["牛乳屋", "asset11.webp", "コンビニギフト券"],
@@ -15,8 +15,8 @@ window.SITE_DATA = { sponsors: [
   ["にゃんトレ", "asset16.webp", "222,222NYANと500JPYC"],
   ["おひさま", "asset17.webp", "ミームーンアクスタ"],
   ["ptes", "asset18.webp", "The冷凍武露里ーズ グッズと馬忍者CUP非公式グッズ"],
-  ["赤い月", "asset19.webp", "描き下ろしNFT"],
+  ["赤い月", "asset19.webp", "特製書き下ろしNFT"],
   ["HIDE_G", "asset20.webp", "ミニミームーンマンカラーフィギュア5体セット"],
   ["Aojin", "asset21.webp", "ディズニーシーのおみやげ"],
-  ["ピカッとらいときょうだい", null, "描き下ろしNFT"]
+  ["ピカッとらいときょうだい", null, "特製書き下ろしNFT"]
 ] };
