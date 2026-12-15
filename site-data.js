@@ -18,5 +18,5 @@ window.SITE_DATA = { sponsors: [
   ["赤い月", "asset19.webp", "特製書き下ろしNFT"],
   ["HIDE_G", "asset20.webp", "ミニミームーンマンカラーフィギュア5体セット"],
   ["Aojin", "asset21.webp", "ディズニーシーのおみやげ"],
-  ["ピカッとらいときょうだい", null, "特製書き下ろしNFT"]
+  ["ピカッと らいときょうだい", null, "特製書き下ろしNFT"]
 ] };
