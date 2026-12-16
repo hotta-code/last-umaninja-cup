@@ -2,3 +2,11 @@
 
 .prize-name{display:block;margin-top:5px;color:var(--gold);font-size:clamp(14px,1.5vw,17px);line-height:1.55;text-wrap:balance}
 .gallery .text-only{display:grid;place-items:center;border:1px solid #a98743;border-radius:8px;background:radial-gradient(ellipse at top,#49351a,var(--bg));min-height:145px}
+.event-dates{max-width:800px;margin:auto;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.event-dates>div{display:grid;grid-template-columns:15em 1fr;align-items:center;padding:16px 20px;gap:6px}
+.event-dates>div+div{border-top:1px solid var(--line)}
+.event-dates dt{font-weight:800;color:var(--gold)}
+.event-dates dd{margin:0}
+.forecast-dates{background:#392a13}
+.forecast-dates a{color:#ffe39a;text-underline-offset:4px;font-weight:bold}
+@media(max-width:660px){.event-dates>div{grid-template-columns:1fr;padding:12px 14px;font-size:15px}}
