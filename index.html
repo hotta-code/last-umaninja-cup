@@ -52,7 +52,25 @@
     </section>
     <section id="predictions">
       <div class="heading"><div class="eyebrow">RACE PREDICTIONS</div><h2>予想屋企画</h2></div>
-      <div class="placeholder"><strong style="color:var(--gold)"><time datetime="2026-12-18">12/18（金）</time>〜<time datetime="2026-12-27">12/27（日）</time></strong><br>予選全5レースで、1位になると思う馬を各レース1頭ずつ選んでください。<br>予想フォームは準備中です。</div>
+      <div class="placeholder"><strong style="color:var(--gold)"><time datetime="2026-12-18">12/18（金）</time>〜<time datetime="2026-12-27">12/27（日）</time></strong><br>予選全5レースで、1位になると思う馬を各レース1頭ずつ選んでください。<br>ニックネームとXアカウントの入力が必要です。受付期間は日本時間です。</div>
+      <p style="text-align:center"><a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSdQQx4IHzP9IdbxLeIcG0Wxojgqg0Mx494UlJHwpVj5y-gbAg/viewform" target="_blank" rel="noopener noreferrer">Googleフォームを別画面で開く ↗</a></p>
+      <iframe id="prediction-form" title="LAST馬忍者CUP 予想屋企画の回答フォーム" loading="lazy" src="https://docs.google.com/forms/d/e/1FAIpQLSdQQx4IHzP9IdbxLeIcG0Wxojgqg0Mx494UlJHwpVj5y-gbAg/viewform?embedded=true" style="display:block;width:100%;max-width:760px;margin:20px auto;border:0;border-radius:10px;background:white" height="1700"></iframe>
+      <script>
+        const predictionFrame = document.getElementById('prediction-form');
+        const opens = Date.parse('2026-12-18T00:00:00+09:00');
+        const closes = Date.parse('2026-12-28T00:00:00+09:00');
+        function sizePredictionForm() {
+          const now = Date.now();
+          predictionFrame.height = now >= opens && now < closes ? 1700 : 410;
+        }
+        sizePredictionForm();
+        if (Date.now() < opens) {
+          setTimeout(() => {
+            sizePredictionForm();
+            predictionFrame.src = predictionFrame.src;
+          }, opens - Date.now() + 30000);
+        }
+      </script>
     </section>
     <section id="results"><div class="heading"><div class="eyebrow">RACE RESULTS</div><h2>レース結果</h2></div><div class="placeholder">レース結果は開催後に掲載します。</div></section>
   </main>
