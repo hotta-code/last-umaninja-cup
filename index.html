@@ -9,6 +9,15 @@
   <link rel="stylesheet" href="styles.css?v=22">
   <script src="site-data.js?v=21" defer></script>
   <script src="app.js?v=20" defer></script>
+  <style>
+    #sheep-notice .sheep-panel{background:linear-gradient(145deg,#fffdf4,#f3e5c9);color:#563f2b;border:2px solid #d5b478;border-radius:18px;padding:clamp(22px,5vw,50px);text-align:center;box-shadow:0 6px 28px #0005}
+    #sheep-notice .notice-label{font-size:14px;font-weight:800;letter-spacing:.12em;color:#795a36}
+    #sheep-notice h2{font-size:clamp(29px,6vw,52px);line-height:1.25;margin:14px 0;color:#6c4e31;font-weight:900;background:none;-webkit-text-fill-color:currentColor;text-shadow:none;filter:none}
+    #sheep-notice h3{font-size:clamp(20px,4vw,32px);line-height:1.45;margin:14px 0;color:#885423;font-weight:900;text-shadow:none}
+    #sheep-notice p{max-width:700px;margin:16px auto;line-height:1.9;color:#563f2b}
+    #sheep-notice .sheep-form{display:inline-block;border-radius:999px;padding:13px 28px;background:#79552f;color:#fff;text-decoration:none;font-weight:800;margin:8px 0}
+    #sheep-notice .form-pending{font-size:14px;color:#795a36;font-weight:700}
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">本文へ移動</a>
@@ -108,6 +117,17 @@
       </script>
     </section>
     <section id="results"><div class="heading"><div class="eyebrow">RACE RESULTS</div><h2>レース結果</h2></div><div class="placeholder">レース結果は開催後に掲載します。</div></section>
+    <section id="sheep-notice" aria-labelledby="sheep-heading">
+      <div class="sheep-panel">
+        <div class="notice-label">おしらせ</div>
+        <h2 id="sheep-heading">🐑 2027ひつじ忍者</h2>
+        <h3>馬忍者ホルダー様 優先受付開始！</h3>
+        <p>愛着のある？お持ちの馬忍者の国旗について、優先受付（〜12/31迄）を開始させていただきます！</p>
+        <p>こちらのGoogleフォームに入力いただけましたら、こちらからご連絡させていただきます。</p>
+        <div id="sheep-form-link"><p class="form-pending">Googleフォームのリンクは準備中です。</p></div>
+        <p>2027年もどうぞよろしくお願いします。</p>
+      </div>
+    </section>
   </main>
   <footer><a class="cta" href="https://x.com/ototto17" target="_blank" rel="noopener noreferrer">公式X @ototto17</a><p>LAST馬忍者CUP とまとぅー王国杯</p></footer>
   <dialog id="viewer" aria-label="告知画像の拡大表示"><button class="dialog-close" type="button" aria-label="拡大表示を閉じる">閉じる ×</button><img alt=""></dialog>
