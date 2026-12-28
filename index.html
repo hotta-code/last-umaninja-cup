@@ -18,6 +18,13 @@
     #sheep-notice .sheep-form{display:inline-block;border-radius:999px;padding:13px 28px;background:#79552f;color:#fff;text-decoration:none;font-weight:800;margin:8px 0}
     #sheep-notice .form-pending{font-size:14px;color:#795a36;font-weight:700}
   </style>
+  <style>
+    .result-films{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start;text-align:center}
+    .result-films figcaption{font-size:18px;color:var(--gold)}
+    .result-films video{display:block;width:100%;height:auto;background:#000}
+    .result-films a{display:block;padding:13px 0;color:var(--gold);font-size:14px}
+    @media(max-width:760px){.result-films{grid-template-columns:1fr;max-width:440px;margin:auto}}
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">本文へ移動</a>
@@ -104,7 +111,32 @@
         <figcaption>予想一覧（31名）　<a href="assets/予想一覧とクラフトビール賞.png" target="_blank" rel="noopener" style="color:var(--gold)">原寸画像を開く ↗</a></figcaption>
       </figure>
     </section>
-    <section id="results"><div class="heading"><div class="eyebrow">RACE RESULTS</div><h2>レース結果</h2></div><div class="placeholder">レース結果は開催後に掲載します。</div></section>
+    <section id="results">
+      <div class="heading"><div class="eyebrow">RACE RESULTS</div><h2>レース結果</h2></div>
+      <div class="result-films">
+        <figure id="result-1">
+          <figcaption>予選 第1レース</figcaption>
+          <video controls playsinline preload="metadata" width="1080" height="1710" aria-label="予選第1レースの結果動画">
+            <source src="assets/copy_10855158-9458-459E-B3C1-77A27CCBFDE5.MOV" type="video/mp4">
+          </video>
+          <a href="assets/copy_10855158-9458-459E-B3C1-77A27CCBFDE5.MOV" target="_blank" rel="noopener">第1レースを別画面で開く ↗</a>
+        </figure>
+        <figure id="result-2">
+          <figcaption>予選 第2レース</figcaption>
+          <video controls playsinline preload="metadata" width="1080" height="1692" aria-label="予選第2レースの結果動画">
+            <source src="assets/copy_BF28D273-50B7-4D2E-847E-D83BE2C2BECE.MOV" type="video/mp4">
+          </video>
+          <a href="assets/copy_BF28D273-50B7-4D2E-847E-D83BE2C2BECE.MOV" target="_blank" rel="noopener">第2レースを別画面で開く ↗</a>
+        </figure>
+        <figure id="result-3">
+          <figcaption>予選 第3レース</figcaption>
+          <video controls playsinline preload="metadata" width="1080" height="1768" aria-label="予選第3レースの結果動画">
+            <source src="assets/copy_D692449D-82D2-4751-92FC-4C1343DF4F42.MOV" type="video/mp4">
+          </video>
+          <a href="assets/copy_D692449D-82D2-4751-92FC-4C1343DF4F42.MOV" target="_blank" rel="noopener">第3レースを別画面で開く ↗</a>
+        </figure>
+      </div>
+    </section>
     <section id="sheep-notice" aria-labelledby="sheep-heading">
       <div class="sheep-panel">
         <div class="notice-label">おしらせ</div>
